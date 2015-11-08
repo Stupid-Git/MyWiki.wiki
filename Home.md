@@ -1,11 +1,7 @@
 
-# Welcome to the MyWiki wiki!
-## Welcome to the MyWiki wiki!
-### Welcome to the MyWiki wiki!
-
----------------------------------------
-Tools
----------------------------------------
+##The Stupid-Git Wiki!
+***
+###Tools
 
 ### BLE
 * (work) nRF chip firmware
