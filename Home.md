@@ -38,3 +38,8 @@
 * **USB COMPOSITE**
 * windows ethernet over USB rndis
 * Chibi-OS
+
+### Interesting (and cheap)
+* **The HACK RF1**  
+  https://greatscottgadgets.com/hackrf/, https://github.com/mossmann/hackrf  
+  https://archive.org/details/sdr-with-hackrf-1  
