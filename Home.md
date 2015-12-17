@@ -43,3 +43,7 @@
 * **The HACK RF1**  
   https://greatscottgadgets.com/hackrf/, https://github.com/mossmann/hackrf  
   https://archive.org/details/sdr-with-hackrf-1  
+
+### Interesting (and NOT cheap)
+* **PicoZed SDR**  
+  http://images.h.analog.com/Web/AnalogDevicesInc/%7B793325e3-2cba-468a-8cfe-c50d11fd2e54%7D_Measurement-control2015_demo2_SDR.pdf
