@@ -5,8 +5,13 @@ If coupled with a serial port (UMDF) you can have a program which connects to th
 https://github.com/Microsoft/Windows-driver-samples/tree/master/general/echo/umdfSocketEcho   
 https://github.com/Microsoft/Windows-driver-samples/tree/master/serial/VirtualSerial   
 The/A problem with this is that the serial port will always exist, even when you are not using it.   
-#### Another UMDF example
-http://www.codeproject.com/Articles/134010/An-UMDF-Driver-for-a-Virtual-Smart-Card-Reader
+
+#### Other UMDF examples 
+http://www.codeproject.com/Articles/134010/An-UMDF-Driver-for-a-Virtual-Smart-Card-Reader    
+https://www.google.co.jp/search?q=CreateSymbolicLinkWithReferenceString+&ie=utf-8&oe=utf-8&hl=ja#hl=ja&q=CreateSymbolicLinkWithReferenceString+VirtualSerial     
+http://blogs.msdn.com/b/888_umdf_4_you/archive/2010/05/28/10017056.aspx   ???    
+http://uzzai.com/Zg06P07W/opening-a-wdf-device-from-virtual-ndis.html    ???    
+
 
 ### Visual DDK
 How usable is this ???
