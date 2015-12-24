@@ -1,4 +1,7 @@
 
+### Instrumentation Amp
+http://cds.linear.com/docs/en/datasheet/1167fc.pdf
+
 ### ADC
 SAR architecture ADC (24bits) 128ksps   
 http://www.analog.com/en/products/analog-to-digital-converters/ad-converters/ad7766.html#product-overview   
