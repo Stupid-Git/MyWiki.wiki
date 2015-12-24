@@ -9,3 +9,6 @@ http://talkingaboutit.azurewebsites.net/post/windows-phone-8-1-ble-communication
 
 ### W10
 https://msdn.microsoft.com/ja-jp/library/windows/apps/dn263090.aspx   
+
+### Appel
+https://developer.apple.com/hardwaredrivers/BluetoothDesignGuidelines.pdf
