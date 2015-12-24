@@ -10,3 +10,7 @@ Windows Use QueryPerformanceCounter and QueryPerformanceFrequency for finest gra
 http://www.boost.org/doc/libs/1_45_0/doc/html/date_time/posix_time.html   
 http://stackoverflow.com/questions/2414359/microsecond-resolution-timestamps-on-windows/11373924#11373924
 http://www.windowstimestamp.com/
+
+
+https://blogs.msdn.microsoft.com/ericlippert/2010/04/08/precision-and-accuracy-of-datetime/
+http://stackoverflow.com/questions/4856659/is-there-an-equivalent-of-gettimeofday-in-net   
