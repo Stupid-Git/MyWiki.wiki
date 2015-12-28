@@ -1,4 +1,5 @@
 
+### Andriod Apps あるある
 
 https://www.google.co.jp/search?q=BLE+on+Andriod+Virtual+Machine&ie=utf-8&oe=utf-8&hl=ja#hl=ja&q=android+how+to+install+apk+from+pc
 
@@ -12,3 +13,10 @@ http://blog.opendatalab.de/hack/2013/11/15/bluetooth-low-energy-tools-library-fo
 https://github.com/grundid/bletools   
 
 https://github.com/cheng81/Android-Bluetooth-Simulator
+
+### Andriod-x86
+http://sourceforge.net/projects/android-x86/   
+http://www.android-x86.org/documents/virtualboxhowto    
+
+
+
