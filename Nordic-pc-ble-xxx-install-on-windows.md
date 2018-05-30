@@ -12,7 +12,7 @@ Dowloaded boost_1_67_0-msvc-14.1-64.exe and installed it in `c:\home\karel\boost
 
     setx BOOST_ROOT "c:\home\karel\boost_1_67_0"
 
-**The compile (below) FAILED due to deprecated symbols, so changed to boost_1_59_0**
+**The compile (below) FAILED due to deprecated symbols ('io_service': is not a member of 'boost::asio'), so changed to boost_1_59_0**
 
 Open a Microsoft Visual Studio `vs2015 x64 Native Tools Command Prompt` and issue the following commands:
 
@@ -27,7 +27,7 @@ I used the following to Build 64-bit Boost with Visual Studio 2015:
 
 From `https://cmake.org/download/` I downloaded and installed `cmake-3.11.2-win64-x64.msi` 
 
-
+### Build pc-ble-driver
 ***
 There was no `build` directory in pc-ble-driver, so I  
 > mkdir build  
@@ -69,5 +69,20 @@ C:\home\karel\tooling\github\NordicSemiconductor\pc-ble-driver-js\pc-ble-driver\
 C:\home\karel\tooling\github\NordicSemiconductor\pc-ble-driver-js\pc-ble-driver\build> `msbuild ALL_BUILD.vcxproj /p:Configuration=Debug`  
 And the build seems to work  
 
-
 ***
+### Build the examples
+As per https://github.com/NordicSemiconductor/pc-ble-driver/tree/master/examples  
+
+    > cd pc-ble-driver\examples\heart_rate_monitor\
+    > mkdir build
+    > cd build
+
+I used the same build flags as I did to make the interface libraries above
+
+    For the Monitor (Peripheral)
+    > heart_rate_monitor\build> cmake -G "Visual Studio 14 Win64" -DBOOST_LIBRARYDIR="c:\home\karel\boost_1_59_0" ..
+    > heart_rate_monitor\build> msbuild ALL_BUILD.vcxproj /p:Configuration=Debug`  
+    And the collector (Central)
+    > heart_rate_collector\build> cmake -G "Visual Studio 14 Win64" -DBOOST_LIBRARYDIR="c:\home\karel\boost_1_59_0" ..
+    > heart_rate_collector\build> msbuild ALL_BUILD.vcxproj /p:Configuration=Debug`  
+
