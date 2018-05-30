@@ -1,3 +1,14 @@
+### xrdp on Raspberry Pi 3 (and zero?)  
+
+$ sudo apt-get update  
+$ sudo apt-get upgrade  
+$ sudo apt-get install xrdp  
+<Gives the following error>  
+E: Unable to locate package xrdp  
+<But update again, then it installs OK>  
+$ sudo apt-get update  
+$ sudo apt-get install xrdp  
+<OK : Remote Desktop just works with no other installs or settings>  
 
 
 #### xrdp
